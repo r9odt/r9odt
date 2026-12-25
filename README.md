@@ -49,7 +49,7 @@ Old keys:
  [moira-dumper](//github.com/r9odt/moira-dumper)  
  [![License](https://img.shields.io/github/license/r9odt/moira-dumper)](//github.com/r9odt/moira-dumper/blob/master/LICENSE)
 
-## My skills is
+## My skills
 
 - ### Developing/programming
 
